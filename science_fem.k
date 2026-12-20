@@ -1,7 +1,7 @@
 namespace science_fem;
 
 import std;
-import .internal.core;
+import .internal.science_fem_core;
 
 struct FemSystem {
     ok:       bool    = false,
@@ -23,7 +23,7 @@ fn assemble(elems: i64, length: f64, stiffness: f64, load: f64) -> FemSystem {
     }
     let n = elems + 1;
     let h = length / (elems * 1.0);
-    let ke = core::elem_ke(stiffness, h);
+    let ke = science_fem_core::elem_ke(stiffness, h);
     let fe = 0.5 * load * h;
     var out = FemSystem { ok: true, rc: 0, nodes: n, .. };
     for e in 0..elems {

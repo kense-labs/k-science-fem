@@ -1,4 +1,4 @@
-namespace core;
+namespace science_fem_core;
 
 import std;
 
