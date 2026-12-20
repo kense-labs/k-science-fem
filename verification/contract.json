@@ -1,0 +1,8 @@
+{
+  "scope": "一维线性帽函数有限元刚度矩阵与载荷向量装配，验证刚度阵对称性、行和守恒与载荷积分总和。",
+  "domain": "单元数量、弹性刚度系数与载荷强度共 24 组状态。",
+  "mutant": [
+    "    if elems < 1 || elems > 7 || stiffness <= 0.0 || length <= 0.0 {",
+    "    if elems < 1 || elems >= 7 || stiffness <= 0.0 || length <= 0.0 {"
+  ]
+}
