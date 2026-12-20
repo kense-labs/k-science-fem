@@ -1,6 +1,6 @@
 # k-science-fem
 
-K1635 · 有限元装配 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1635 · 有限元装配 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 一维线性帽函数有限元刚度矩阵与载荷向量装配，验证刚度阵对称性、行和守恒与载荷积分总和。
 
@@ -11,7 +11,7 @@ K1635 · 有限元装配 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import science_fem;`：
 
 ```sh
-k add kense-labs/k-science-fem --version "^0.1.0"
+k add kense-labs/k-science-fem --version "^0.1.1"
 k lock
 k audit
 ```
