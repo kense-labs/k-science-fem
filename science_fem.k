@@ -12,12 +12,12 @@ struct FemSystem {
     load_sum: f64     = 0.0,
 }
 
-fn fem_diagnostic(rc: i64) -> const u8[:] {
+inline fn fem_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "invalid element count, stiffness, or domain length";
 }
 
-fn assemble(elems: i64, length: f64, stiffness: f64, load: f64) -> FemSystem {
+inline fn assemble(elems: i64, length: f64, stiffness: f64, load: f64) -> FemSystem {
     if elems < 1 || elems > 7 || stiffness <= 0.0 || length <= 0.0 {
         return FemSystem { ok: false, rc: 1, .. };
     }
